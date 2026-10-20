@@ -1148,6 +1148,17 @@ blockquote .cal {
   margin: 32px auto;
 }
 
+/* Aviso destacado para enviar el comprobante */
+.pago__aviso {
+  max-width: 340px;
+  margin-inline: auto;
+  padding: 14px 20px;
+  font-size: 15px;
+  line-height: 1.5;
+  border: 1px dashed currentColor;
+  border-radius: 16px;
+}
+
 /* Preguntas frecuentes */
 @media (min-width: 900px) {
   .faq .grilla-2 {
