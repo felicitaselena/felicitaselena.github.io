@@ -28,15 +28,15 @@
   --f-cal: 'Allison', cursive;
 
   /* Escala */
-  --h1: clamp(56px, 7vw, 104px);
-  --h2: clamp(44px, 5vw, 72px);
-  --h3: clamp(26px, 2.4vw, 32px);
-  --texto: clamp(16px, 1.2vw, 18px);
+  --h1: clamp(64px, 8.6vw, 136px);
+  --h2: clamp(50px, 6vw, 92px);
+  --h3: clamp(30px, 2.8vw, 42px);
+  --texto: clamp(18px, 1.5vw, 22px);
 
   /* Layout */
-  --ancho: 1180px;
+  --ancho: 1400px;
   --margen: clamp(20px, 5vw, 40px);
-  --aire: clamp(72px, 10vw, 128px);
+  --aire: clamp(64px, 7.5vw, 120px);
   --header: 76px;
 }
 
@@ -211,7 +211,7 @@ strong {
 }
 
 .h2--mediano {
-  font-size: clamp(36px, 3.6vw, 52px);
+  font-size: clamp(40px, 4.4vw, 66px);
   line-height: 1.05;
 }
 
@@ -252,8 +252,8 @@ strong {
 p .cal,
 li .cal,
 blockquote .cal {
-  font-size: 1.6em;
-  line-height: 0.6;
+  font-size: 2em;
+  line-height: 0.5;
 }
 
 .h1 .cal,
@@ -277,15 +277,15 @@ blockquote .cal {
 }
 
 .etiqueta {
-  font-size: 13px;
+  font-size: clamp(14px, 1.15vw, 17px);
   font-weight: 500;
   line-height: 1.5;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
 }
 
 .texto-grande {
-  font-size: clamp(18px, 1.5vw, 20px);
+  font-size: clamp(20px, 1.8vw, 26px);
 }
 
 .texto p + p {
@@ -359,12 +359,12 @@ blockquote .cal {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 50px;
-  padding: 0 30px;
+  min-height: 58px;
+  padding: 6px 34px;
   font-family: var(--f-texto);
-  font-size: 14px;
+  font-size: clamp(15px, 1.15vw, 17px);
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   text-decoration: none;
   text-align: center;
@@ -403,7 +403,7 @@ blockquote .cal {
 }
 
 .link-subrayado {
-  font-size: 19px;
+  font-size: clamp(20px, 1.6vw, 23px);
   font-weight: 500;
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -426,7 +426,7 @@ blockquote .cal {
   position: relative;
   /* Deja lugar para el filete exterior (outline-offset de 12 px) */
   width: calc(100% - 26px);
-  max-width: 460px;
+  max-width: 580px;
   margin-inline: auto;
 }
 
@@ -503,8 +503,8 @@ blockquote .cal {
 }
 
 .chip {
-  padding: 10px 22px;
-  font-size: 15px;
+  padding: 12px 26px;
+  font-size: clamp(16px, 1.3vw, 19px);
   font-weight: 500;
   line-height: 1.4;
   border: 1px solid currentColor;
@@ -561,7 +561,7 @@ blockquote .cal {
   top: 10px;
   left: 0;
   font-family: var(--f-cal);
-  font-size: 46px;
+  font-size: 60px;
   line-height: 1;
   color: var(--acento);
 }
@@ -722,7 +722,7 @@ blockquote .cal {
 
   .menu__link {
     min-height: 44px;
-    font-size: clamp(13px, 1.05vw, 15px);
+    font-size: clamp(13px, 1.25vw, 18px);
     white-space: nowrap;
     border: 0;
   }
@@ -801,12 +801,12 @@ blockquote .cal {
 }
 
 .hero .marco {
-  max-width: 420px;
+  max-width: 540px;
 }
 
 @media (min-width: 900px) {
   .hero .grilla-2 {
-    grid-template-columns: 1.1fr 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -836,7 +836,7 @@ blockquote .cal {
 }
 
 .presentacion .marco {
-  max-width: 400px;
+  max-width: 500px;
 }
 
 .presentacion .halo {
@@ -848,7 +848,7 @@ blockquote .cal {
   margin-top: 40px;
   padding-top: 32px;
   font-family: var(--f-titulo);
-  font-size: clamp(30px, 3vw, 40px);
+  font-size: clamp(34px, 3.6vw, 52px);
   line-height: 1.1;
   border-top: 1px solid color-mix(in srgb, var(--fg) 35%, transparent);
 }
@@ -887,7 +887,7 @@ blockquote .cal {
 
 /* Soy Felicitas */
 .soy .marco {
-  max-width: 400px;
+  max-width: 500px;
 }
 
 .soy__etiqueta {
@@ -919,7 +919,7 @@ blockquote .cal {
 
 @media (min-width: 760px) {
   .tarjetas {
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
 }
 
@@ -931,7 +931,7 @@ blockquote .cal {
 }
 
 .tarjeta .arco {
-  width: min(100%, 320px);
+  width: min(100% - 20px, 420px);
   outline-offset: 10px;
 }
 
@@ -989,13 +989,13 @@ blockquote .cal {
 }
 
 .capitulo__lado .marco {
-  max-width: 280px;
+  max-width: 360px;
   margin: 40px 0 0 12px;
 }
 
 .capitulo__texto {
-  max-width: 680px;
-  font-size: 18px;
+  max-width: 780px;
+  font-size: clamp(18px, 1.5vw, 22px);
   line-height: 1.75;
 }
 
@@ -1024,19 +1024,6 @@ blockquote .cal {
   font-size: clamp(48px, 6vw, 72px);
 }
 
-.cierre {
-  isolation: isolate;
-}
-
-.cierre .halo {
-  top: 50%;
-  left: 50%;
-  z-index: -1;
-  width: min(92vw, 820px);
-  height: min(60vw, 420px);
-  transform: translate(-50%, -50%) rotate(-6deg);
-}
-
 .cierre__frase {
   max-width: 880px;
   margin: 0 auto 40px;
@@ -1049,7 +1036,7 @@ blockquote .cal {
    12. Diseño Humano
    -------------------------------------------------------------------------- */
 .descubrir .marco {
-  max-width: 420px;
+  max-width: 520px;
 }
 
 .descubrir .halo {
@@ -1065,7 +1052,7 @@ blockquote .cal {
 /* Ilustración de la Carta */
 .carta-ilustracion {
   position: relative;
-  width: min(100%, 360px);
+  width: min(100%, 480px);
   margin: 24px auto;
 }
 
@@ -1080,7 +1067,7 @@ blockquote .cal {
 
 .carta-ilustracion__hoja {
   position: relative;
-  padding: 72px 36px 44px;
+  padding: 92px 40px 56px;
   color: var(--verde);
   text-align: center;
   background: var(--rosa-dior);
@@ -1115,7 +1102,7 @@ blockquote .cal {
 /* Inversión + pago */
 .precio {
   font-family: var(--f-titulo);
-  font-size: clamp(64px, 9vw, 120px);
+  font-size: clamp(68px, 9.5vw, 140px);
   line-height: 1;
 }
 
@@ -1141,7 +1128,15 @@ blockquote .cal {
 }
 
 .pago .btn {
-  min-width: min(100%, 280px);
+  min-width: min(100%, 340px);
+}
+
+@media (max-width: 1099px) {
+  .pago .btn {
+    padding-inline: 16px;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+  }
 }
 
 .pago .ornamento {
@@ -1150,10 +1145,10 @@ blockquote .cal {
 
 /* Aviso destacado para enviar el comprobante */
 .pago__aviso {
-  max-width: 340px;
+  max-width: 420px;
   margin-inline: auto;
-  padding: 14px 20px;
-  font-size: 15px;
+  padding: 16px 24px;
+  font-size: clamp(16px, 1.25vw, 18px);
   line-height: 1.5;
   border: 1px dashed currentColor;
   border-radius: 16px;
@@ -1162,7 +1157,7 @@ blockquote .cal {
 /* Preguntas frecuentes */
 @media (min-width: 900px) {
   .faq .grilla-2 {
-    grid-template-columns: 1fr 1.6fr;
+    grid-template-columns: 1fr 1.7fr;
     align-items: start;
   }
 }
@@ -1176,7 +1171,7 @@ blockquote .cal {
   grid-template-columns: 1.35fr 1fr;
   gap: 28px;
   align-items: end;
-  max-width: 560px;
+  max-width: 700px;
   margin-inline: auto;
 }
 
@@ -1241,32 +1236,42 @@ blockquote .cal {
   margin-bottom: 14px;
 }
 
-.inversion-centrada {
-  isolation: isolate;
-}
-
-.inversion-centrada .halo {
-  top: 50%;
-  left: 50%;
-  z-index: -1;
-  width: min(96vw, 640px);
-  height: min(118vw, 460px);
-  transform: translate(-50%, -50%) rotate(-8deg);
-}
-
-.inversion-centrada .halo + .halo {
-  width: min(80vw, 600px);
-  transform: translate(-50%, -50%) rotate(6deg);
-}
-
-@media (max-width: 599px) {
-  .inversion-centrada .halo {
-    display: none;
-  }
+/* El óvalo es el propio contenedor: crece con el texto, así las líneas nunca lo cruzan */
+.cierre > .contenedor,
+.inversion-centrada > .contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .inversion-centrada > .contenedor > * + * {
-  margin-top: 20px;
+  margin-top: 18px;
+}
+
+.inversion-centrada .texto-grande {
+  max-width: 24em;
+  text-wrap: balance;
+}
+
+.inversion-centrada .chips {
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 700px) {
+  .cierre > .contenedor,
+  .inversion-centrada > .contenedor {
+    width: min(100% - 2 * var(--margen) - 32px, 1000px);
+    padding: clamp(76px, 8vw, 116px) 13%;
+    border: 1px solid var(--acento);
+    border-radius: 50%;
+    outline: 1px solid var(--acento);
+    outline-offset: 14px;
+  }
+
+  .cierre > .contenedor {
+    width: min(100% - 2 * var(--margen) - 32px, 1200px);
+  }
 }
 
 /* --------------------------------------------------------------------------
